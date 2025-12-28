@@ -3,17 +3,40 @@
     {{ .Content }}
 </div>
 
-<!-- Recent Blog Posts -->
-<section class="recent-posts">
-    {{ $posts := where .Site.RegularPages "Section" "blog" }}
-    {{ $recentPosts := first 3 $posts }}
-    {{ if $recentPosts }}
-    <h2>Recent Blog Posts</h2>
-    <ul class="recent-posts-list">
-        {{ range $recentPosts }}
-        <li class="recent-post-item">
-            <h3><a href="{{ .Permalink }}">{{ .Title }}</a></h3>
-            <div class="post-meta">
+<!-- Recent Notes -->
+<section class="recent-notes">
+    {{ $notes := where .Site.RegularPages "Section" "notes" }}
+    {{ $recentNotes := first 5 $notes }}
+    {{ if $recentNotes }}
+    <h2>Recent Notes & Articles</h2>
+    <div class="note-highlights">
+        {{ range $recentNotes }}
+        <div class="note-item">
+            <div class="note-header">
+                <div class="note-title"><a href="{{ .Permalink }}">{{ .Title }}</a></div>
+                {{ if .Params.series }}
+                <div class="note-series">
+                    Series: {{ range .Params.series }}<a href="{{ "/series/" | relLangURL }}{{ . | urlize }}" class="series-link-text">{{ . }}</a>{{ end }}
+                </div>
+                {{ end }}
+            </div>
+
+            {{ if .Params.authors }}
+            <div class="note-authors">Authors: {{ delimit .Params.authors ", " }}</div>
+            {{ end }}
+
+            {{ if .Params.description }}
+            <p>{{ .Params.description }}</p>
+            {{ end }}
+            
+            <div class="note-actions">
+                <a href="{{ .Permalink }}" class="view-note">Read Note →</a>
+                {{ if .Params.paperUrl }}
+                <a href="{{ .Params.paperUrl }}" target="_blank" class="original-link">Original Source →</a>
+                {{ end }}
+            </div>
+
+            <div class="note-meta">
                 <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time>
                 {{ if .Params.tags }}
                 | Tags: 
@@ -23,36 +46,10 @@
                 {{ end }}
                 {{ end }}
             </div>
-            {{ if .Params.description }}
-            <p class="post-description">{{ .Params.description }}</p>
-            {{ end }}
-        </li>
-        {{ end }}
-    </ul>
-    <p class="view-all"><a href="/blog/">View all posts →</a></p>
-    {{ end }}
-</section>
-
-<!-- Recent Papers -->
-<section class="recent-papers">
-    {{ $papers := where .Site.RegularPages "Section" "papershelf" }}
-    {{ $recentPapers := first 3 $papers }}
-    {{ if $recentPapers }}
-    <h2>Recent Papers & Reading</h2>
-    <div class="paper-highlights">
-        {{ range $recentPapers }}
-        <div class="paper-item">
-            <div class="paper-title"><a href="{{ .Permalink }}">{{ .Title }}</a></div>
-            <div class="paper-authors">{{ delimit .Params.authors ", " }}</div>
-            <div class="paper-venue">{{ .Params.venue }}, {{ .Params.year }}</div>
-            <p>{{ .Params.description }}</p>
-            {{ if .Params.paperUrl }}
-            <a href="{{ .Params.paperUrl }}" target="_blank" class="paper-link">Read Original Paper →</a>
-            {{ end }}
         </div>
         {{ end }}
     </div>
-    <p class="view-all"><a href="/papershelf/">View all papers →</a></p>
+    <p class="view-all"><a href="/notes/">View all notes →</a></p>
     {{ end }}
 </section>
 {{ end }}

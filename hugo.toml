@@ -2,6 +2,11 @@ baseURL = 'https://saurav-shrivastav.github.io/'
 languageCode = 'en-us'
 title = 'Saurav Shrivastav'
 
+[taxonomies]
+  tag = "tags"
+  category = "categories"
+  series = "series"
+
 [menu]
   [[menu.main]]
     name = "Home"
@@ -12,8 +17,8 @@ title = 'Saurav Shrivastav'
     url = "/blog/"
     weight = 2
   [[menu.main]]
-    name = "Papershelf"
-    url = "/papershelf/"
+    name = "Notes"
+    url = "/notes/"
     weight = 3
   [[menu.main]]
     name = "About"

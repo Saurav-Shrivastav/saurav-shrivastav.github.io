@@ -1,0 +1,73 @@
+{{ define "main" }}
+<div class="notes-intro">
+    <h1>{{ .Title }}</h1>
+    {{ .Content }}
+</div>
+
+<section class="notes-list">
+    <!-- Group pages by Series -->
+    {{ $seriesMap := dict }}
+    {{ $standalone := slice }}
+    
+    {{ range .Data.Pages }}
+        {{ $page := . }}
+        {{ if .Params.series }}
+            {{ range .Params.series }}
+                {{ $sName := . }}
+                {{ $sPages := index $seriesMap $sName | default slice }}
+                {{ $sPages = $sPages | append $page }}
+                {{ $seriesMap = merge $seriesMap (dict $sName $sPages) }}
+            {{ end }}
+        {{ else }}
+            {{ $standalone = $standalone | append . }}
+        {{ end }}
+    {{ end }}
+
+    <!-- Render Series Groups -->
+    {{ range $name, $pages := $seriesMap }}
+    <div class="series-group">
+        <details open>
+            <summary class="series-summary">
+                <span class="series-name">
+                    Series: <a href="{{ "/series/" | relLangURL }}{{ $name | urlize }}" class="series-link">{{ $name }}</a>
+                </span>
+                <span class="series-count">{{ len $pages }} notes</span>
+            </summary>
+            <div class="series-content">
+                <ul class="notes-ul">
+                    {{ range $pages }}
+                    <li class="note-li">
+                        <span class="note-date">{{ .Date.Format "Jan 02, 2006" }}:</span>
+                        <a href="{{ .Permalink }}" class="note-link">{{ .Title }}</a>
+                    </li>
+                    {{ end }}
+                </ul>
+            </div>
+        </details>
+    </div>
+    {{ end }}
+
+    <!-- Render Standalone Notes -->
+    {{ if $standalone }}
+    <div class="series-group">
+        <details open>
+            <summary class="series-summary">
+                <span class="series-name">Other Notes</span>
+                <span class="series-count">{{ len $standalone }} notes</span>
+            </summary>
+            <div class="series-content">
+                <ul class="notes-ul">
+                    {{ range $standalone }}
+                    <li class="note-li">
+                        <span class="note-date">{{ .Date.Format "Jan 02, 2006" }}:</span>
+                        <a href="{{ .Permalink }}" class="note-link">{{ .Title }}</a>
+                    </li>
+                    {{ end }}
+                </ul>
+            </div>
+        </details>
+    </div>
+    {{ end }}
+
+</section>
+{{ end }}

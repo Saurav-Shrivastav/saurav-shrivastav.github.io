@@ -44,7 +44,7 @@ Garbage in, garbage out. AI Engineers build robust pipelines to validate, versio
 The lifecycle is a continuous loop, not a straight line.
 
 <div class="diagram-container">
-    <img src="/images/blog/ai-eng-intro/ai-lifecycle.jpg" alt="AI Engineering Lifecycle Diagram">
+    <img src="/images/notes/ai-lifecycle.jpg" alt="AI Engineering Lifecycle Diagram">
 </div>
 
 ### 1. Problem & Data

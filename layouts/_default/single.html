@@ -1,8 +1,16 @@
 {{ define "main" }}
 <h1>{{ .Title }}</h1>
-{{ if and (not .Date.IsZero) (eq .Section "blog") }}
+{{ if and (not .Date.IsZero) (or (eq .Section "blog") (eq .Section "notes")) }}
 <div class="blog-meta">
     <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time>
+    
+    {{ if .Params.series }}
+    | Series: 
+    {{ range .Params.series }}
+        <a href="{{ "/series/" | relLangURL }}{{ . | urlize }}">{{ . }}</a>
+    {{ end }}
+    {{ end }}
+
     {{ if .Params.tags }}
     | Tags: 
     {{ range $index, $tag := .Params.tags }}
