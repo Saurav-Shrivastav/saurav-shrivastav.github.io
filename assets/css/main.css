@@ -827,3 +827,52 @@ details:not([open]) .series-summary {
     background-clip: text;
     font-weight: 700;
 }
+
+/* Code styling - inline code */
+code {
+    font-family: 'SF Mono', 'Fira Code', 'Monaco', 'Consolas', 'Liberation Mono', monospace;
+    font-size: 0.9em;
+    background-color: #f4f4f5;
+    padding: 0.15em 0.4em;
+    border-radius: 4px;
+    color: #1a1a1a;
+    border: 1px solid #e4e4e7;
+}
+
+/* Code blocks */
+pre {
+    background-color: #1e1e2e;
+    color: #cdd6f4;
+    padding: 1.25rem 1.5rem;
+    border-radius: 8px;
+    overflow-x: auto;
+    margin: 1.5rem 0;
+    border: 1px solid #313244;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+pre code {
+    background: none;
+    padding: 0;
+    border: none;
+    border-radius: 0;
+    color: inherit;
+    font-size: 0.9rem;
+    line-height: 1.6;
+}
+
+/* Math/formula specific styling - for plain text formulas */
+pre.formula, .formula-block {
+    background-color: #fafbfc;
+    color: #24292e;
+    border: 1px solid #e1e4e8;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    text-align: center;
+    padding: 1rem 1.5rem;
+}
+
+/* Syntax highlighting hints */
+pre .keyword { color: #cba6f7; }
+pre .string { color: #a6e3a1; }
+pre .comment { color: #6c7086; font-style: italic; }
+pre .number { color: #fab387; }
