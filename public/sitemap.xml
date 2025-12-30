@@ -2,79 +2,79 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://saurav-shrivastav.github.io/categories/ai-engineering/</loc>
+    <loc>http://localhost:1313/categories/ai-engineering/</loc>
     <lastmod>2025-12-28T10:00:00+05:30</lastmod>
   </url><url>
-    <loc>https://saurav-shrivastav.github.io/series/ai-engineering-101/</loc>
+    <loc>http://localhost:1313/series/ai-engineering-101/</loc>
     <lastmod>2025-12-28T10:00:00+05:30</lastmod>
   </url><url>
-    <loc>https://saurav-shrivastav.github.io/tags/architecture/</loc>
+    <loc>http://localhost:1313/tags/architecture/</loc>
     <lastmod>2025-12-28T10:00:00+05:30</lastmod>
   </url><url>
-    <loc>https://saurav-shrivastav.github.io/categories/</loc>
+    <loc>http://localhost:1313/categories/</loc>
     <lastmod>2025-12-28T10:00:00+05:30</lastmod>
   </url><url>
-    <loc>https://saurav-shrivastav.github.io/notes/llm-deep-dive/</loc>
+    <loc>http://localhost:1313/notes/llm-deep-dive/</loc>
     <lastmod>2025-12-28T10:00:00+05:30</lastmod>
   </url><url>
-    <loc>https://saurav-shrivastav.github.io/tags/fine-tuning/</loc>
+    <loc>http://localhost:1313/tags/fine-tuning/</loc>
     <lastmod>2025-12-28T10:00:00+05:30</lastmod>
   </url><url>
-    <loc>https://saurav-shrivastav.github.io/tags/inference/</loc>
+    <loc>http://localhost:1313/tags/inference/</loc>
     <lastmod>2025-12-28T10:00:00+05:30</lastmod>
   </url><url>
-    <loc>https://saurav-shrivastav.github.io/tags/llm/</loc>
+    <loc>http://localhost:1313/tags/llm/</loc>
     <lastmod>2025-12-28T10:00:00+05:30</lastmod>
   </url><url>
-    <loc>https://saurav-shrivastav.github.io/series/</loc>
+    <loc>http://localhost:1313/series/</loc>
     <lastmod>2025-12-28T10:00:00+05:30</lastmod>
   </url><url>
-    <loc>https://saurav-shrivastav.github.io/tags/</loc>
+    <loc>http://localhost:1313/tags/</loc>
     <lastmod>2025-12-28T10:00:00+05:30</lastmod>
   </url><url>
-    <loc>https://saurav-shrivastav.github.io/tags/transformers/</loc>
+    <loc>http://localhost:1313/tags/transformers/</loc>
     <lastmod>2025-12-28T10:00:00+05:30</lastmod>
   </url><url>
-    <loc>https://saurav-shrivastav.github.io/tags/ai-fundamentals/</loc>
+    <loc>http://localhost:1313/tags/ai-fundamentals/</loc>
     <lastmod>2025-12-25T16:12:33+05:30</lastmod>
   </url><url>
-    <loc>https://saurav-shrivastav.github.io/notes/ai-vs-ml-vs-dl/</loc>
+    <loc>http://localhost:1313/notes/ai-vs-ml-vs-dl/</loc>
     <lastmod>2025-12-25T16:12:33+05:30</lastmod>
   </url><url>
-    <loc>https://saurav-shrivastav.github.io/tags/deep-learning/</loc>
+    <loc>http://localhost:1313/tags/deep-learning/</loc>
     <lastmod>2025-12-25T16:12:33+05:30</lastmod>
   </url><url>
-    <loc>https://saurav-shrivastav.github.io/tags/machine-learning/</loc>
+    <loc>http://localhost:1313/tags/machine-learning/</loc>
     <lastmod>2025-12-25T16:12:33+05:30</lastmod>
   </url><url>
-    <loc>https://saurav-shrivastav.github.io/tags/ai-engineering/</loc>
+    <loc>http://localhost:1313/tags/ai-engineering/</loc>
     <lastmod>2025-12-24T12:26:28+05:30</lastmod>
   </url><url>
-    <loc>https://saurav-shrivastav.github.io/tags/introduction/</loc>
+    <loc>http://localhost:1313/tags/introduction/</loc>
     <lastmod>2025-12-24T12:26:28+05:30</lastmod>
   </url><url>
-    <loc>https://saurav-shrivastav.github.io/notes/ai-eng-intro/</loc>
+    <loc>http://localhost:1313/notes/ai-eng-intro/</loc>
     <lastmod>2025-12-24T12:26:28+05:30</lastmod>
   </url><url>
-    <loc>https://saurav-shrivastav.github.io/tags/mlops/</loc>
+    <loc>http://localhost:1313/tags/mlops/</loc>
     <lastmod>2025-12-24T12:26:28+05:30</lastmod>
   </url><url>
-    <loc>https://saurav-shrivastav.github.io/tags/system-design/</loc>
+    <loc>http://localhost:1313/tags/system-design/</loc>
     <lastmod>2025-12-24T12:26:28+05:30</lastmod>
   </url><url>
-    <loc>https://saurav-shrivastav.github.io/about/</loc>
+    <loc>http://localhost:1313/about/</loc>
     <lastmod>2025-06-28T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://saurav-shrivastav.github.io/blog/</loc>
+    <loc>http://localhost:1313/blog/</loc>
     <lastmod>2025-06-28T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://saurav-shrivastav.github.io/contact/</loc>
+    <loc>http://localhost:1313/contact/</loc>
     <lastmod>2025-06-28T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://saurav-shrivastav.github.io/</loc>
+    <loc>http://localhost:1313/</loc>
     <lastmod>2025-06-28T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://saurav-shrivastav.github.io/notes/</loc>
+    <loc>http://localhost:1313/notes/</loc>
     <lastmod>2025-06-28T00:00:00+00:00</lastmod>
   </url>
 </urlset>

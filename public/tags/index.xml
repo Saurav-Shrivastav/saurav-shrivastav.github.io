@@ -2,94 +2,94 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Tags on Saurav Shrivastav</title>
-    <link>https://saurav-shrivastav.github.io/tags/</link>
+    <link>http://localhost:1313/tags/</link>
     <description>Recent content in Tags on Saurav Shrivastav</description>
     <generator>Hugo</generator>
     <language>en-us</language>
     <lastBuildDate>Sun, 28 Dec 2025 10:00:00 +0530</lastBuildDate>
-    <atom:link href="https://saurav-shrivastav.github.io/tags/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="http://localhost:1313/tags/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Architecture</title>
-      <link>https://saurav-shrivastav.github.io/tags/architecture/</link>
+      <link>http://localhost:1313/tags/architecture/</link>
       <pubDate>Sun, 28 Dec 2025 10:00:00 +0530</pubDate>
-      <guid>https://saurav-shrivastav.github.io/tags/architecture/</guid>
+      <guid>http://localhost:1313/tags/architecture/</guid>
       <description></description>
     </item>
     <item>
       <title>Fine-Tuning</title>
-      <link>https://saurav-shrivastav.github.io/tags/fine-tuning/</link>
+      <link>http://localhost:1313/tags/fine-tuning/</link>
       <pubDate>Sun, 28 Dec 2025 10:00:00 +0530</pubDate>
-      <guid>https://saurav-shrivastav.github.io/tags/fine-tuning/</guid>
+      <guid>http://localhost:1313/tags/fine-tuning/</guid>
       <description></description>
     </item>
     <item>
       <title>Inference</title>
-      <link>https://saurav-shrivastav.github.io/tags/inference/</link>
+      <link>http://localhost:1313/tags/inference/</link>
       <pubDate>Sun, 28 Dec 2025 10:00:00 +0530</pubDate>
-      <guid>https://saurav-shrivastav.github.io/tags/inference/</guid>
+      <guid>http://localhost:1313/tags/inference/</guid>
       <description></description>
     </item>
     <item>
       <title>LLM</title>
-      <link>https://saurav-shrivastav.github.io/tags/llm/</link>
+      <link>http://localhost:1313/tags/llm/</link>
       <pubDate>Sun, 28 Dec 2025 10:00:00 +0530</pubDate>
-      <guid>https://saurav-shrivastav.github.io/tags/llm/</guid>
+      <guid>http://localhost:1313/tags/llm/</guid>
       <description></description>
     </item>
     <item>
       <title>Transformers</title>
-      <link>https://saurav-shrivastav.github.io/tags/transformers/</link>
+      <link>http://localhost:1313/tags/transformers/</link>
       <pubDate>Sun, 28 Dec 2025 10:00:00 +0530</pubDate>
-      <guid>https://saurav-shrivastav.github.io/tags/transformers/</guid>
+      <guid>http://localhost:1313/tags/transformers/</guid>
       <description></description>
     </item>
     <item>
       <title>AI Fundamentals</title>
-      <link>https://saurav-shrivastav.github.io/tags/ai-fundamentals/</link>
+      <link>http://localhost:1313/tags/ai-fundamentals/</link>
       <pubDate>Thu, 25 Dec 2025 16:12:33 +0530</pubDate>
-      <guid>https://saurav-shrivastav.github.io/tags/ai-fundamentals/</guid>
+      <guid>http://localhost:1313/tags/ai-fundamentals/</guid>
       <description></description>
     </item>
     <item>
       <title>Deep Learning</title>
-      <link>https://saurav-shrivastav.github.io/tags/deep-learning/</link>
+      <link>http://localhost:1313/tags/deep-learning/</link>
       <pubDate>Thu, 25 Dec 2025 16:12:33 +0530</pubDate>
-      <guid>https://saurav-shrivastav.github.io/tags/deep-learning/</guid>
+      <guid>http://localhost:1313/tags/deep-learning/</guid>
       <description></description>
     </item>
     <item>
       <title>Machine Learning</title>
-      <link>https://saurav-shrivastav.github.io/tags/machine-learning/</link>
+      <link>http://localhost:1313/tags/machine-learning/</link>
       <pubDate>Thu, 25 Dec 2025 16:12:33 +0530</pubDate>
-      <guid>https://saurav-shrivastav.github.io/tags/machine-learning/</guid>
+      <guid>http://localhost:1313/tags/machine-learning/</guid>
       <description></description>
     </item>
     <item>
       <title>AI Engineering</title>
-      <link>https://saurav-shrivastav.github.io/tags/ai-engineering/</link>
+      <link>http://localhost:1313/tags/ai-engineering/</link>
       <pubDate>Wed, 24 Dec 2025 12:26:28 +0530</pubDate>
-      <guid>https://saurav-shrivastav.github.io/tags/ai-engineering/</guid>
+      <guid>http://localhost:1313/tags/ai-engineering/</guid>
       <description></description>
     </item>
     <item>
       <title>Introduction</title>
-      <link>https://saurav-shrivastav.github.io/tags/introduction/</link>
+      <link>http://localhost:1313/tags/introduction/</link>
       <pubDate>Wed, 24 Dec 2025 12:26:28 +0530</pubDate>
-      <guid>https://saurav-shrivastav.github.io/tags/introduction/</guid>
+      <guid>http://localhost:1313/tags/introduction/</guid>
       <description></description>
     </item>
     <item>
       <title>MLOps</title>
-      <link>https://saurav-shrivastav.github.io/tags/mlops/</link>
+      <link>http://localhost:1313/tags/mlops/</link>
       <pubDate>Wed, 24 Dec 2025 12:26:28 +0530</pubDate>
-      <guid>https://saurav-shrivastav.github.io/tags/mlops/</guid>
+      <guid>http://localhost:1313/tags/mlops/</guid>
       <description></description>
     </item>
     <item>
       <title>System Design</title>
-      <link>https://saurav-shrivastav.github.io/tags/system-design/</link>
+      <link>http://localhost:1313/tags/system-design/</link>
       <pubDate>Wed, 24 Dec 2025 12:26:28 +0530</pubDate>
-      <guid>https://saurav-shrivastav.github.io/tags/system-design/</guid>
+      <guid>http://localhost:1313/tags/system-design/</guid>
       <description></description>
     </item>
   </channel>
